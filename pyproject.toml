@@ -1,0 +1,26 @@
+[project]
+name = "xtcocotools"
+dynamic = ["version", "dependencies"]
+description = "Extended COCO API"
+requires-python = ">=3.6"
+readme = "README.md"
+license-files = ["LICENSE"]
+license = "MIT"
+
+[project.urls]
+homepage = "https://github.com/jin-s13/xtcocoapi"
+repository = "https://github.com/jin-s13/xtcocoapi"
+
+[build-system]
+requires = ["setuptools>=18.0", "cython>=0.27.3", "numpy"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["xtcocotools"]
+
+[tool.setuptools.dynamic]
+version = { attr = "xtcocotools.version.__version__" }
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.data-files]
+common = ["common/*"]
